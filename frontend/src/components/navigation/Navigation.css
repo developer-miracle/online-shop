@@ -1,0 +1,81 @@
+.link-style {
+  /* user-select: none;
+  color: #2B2A28;
+  text-decoration: none;
+  padding: 0 5px; */
+  /* margin: 0 5px; */
+  /* height: 35px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center; */
+  /* font-size: calc(12px + 6 * (100vw / 1920)); */
+  /* font-size: 18px;
+  line-height: 130%;
+  min-width: fit-content !important; */
+
+  /* font-family: 'Roboto Condensed', sans-serif; */
+  /* font-family: "Arimo", sans-serif; */
+
+  /* font: 600 18px / 26px Open Sans, sans-serif; */
+  /* word-break: break-word; */
+  /* font-optical-sizing: auto; */
+
+  /* font-weight: 600; */
+  /* font-style: 'normal'; */
+}
+
+.navmenu_3 {
+  /* position: relative; */
+  /* padding: 10px 20px; */
+  /* text-transform: uppercase; */
+  /* margin: 20px 0 40px 0;  */
+  /* display: flex;
+  justify-content: center; */
+}
+
+.navmenu_3 .line {
+  /* height: 2px;
+  position: absolute;
+  bottom: 0;
+  margin: 10px 0 0 0;
+  background: #fdb1a2; */
+}
+
+.navmenu_3 ul {
+  /* padding: 0;
+  margin: 0;
+  list-style: none;
+  display: flex; */
+}
+
+.navmenu_3 ul li {
+  /* margin: 0 40px 0 0;
+  transition: all 0.4s ease; */
+}
+
+.navmenu_3 ul li:last-child {
+  /* margin: 0; */
+}
+
+.navmenu_3 ul li a {
+  /* color: #337AB7;
+  display: block;
+  font-size: 20px;
+  text-decoration: none; */
+}
+
+.navmenu_3 ul li:hover a,
+.navmenu_3 ul li.active a {
+  /* color: #000;
+  text-decoration: none; */
+}
+
+.pl-0 {
+  /* padding-left: 0; */
+}
+
+
+.navmenu {
+  
+}

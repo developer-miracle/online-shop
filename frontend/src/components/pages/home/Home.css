@@ -1,0 +1,73 @@
+.slick-custom-dots{
+    list-style-type: none;
+    display: flex !important;
+    justify-content: center;
+    width: 100%;
+    padding: 0;
+    padding-top: 2px;
+    position: relative;
+}
+
+ .slick-custom-dots li{
+    width: 25px;
+    height: 6px;
+    border-radius: 2px;
+    margin: 0 5px;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.slick-custom-dots li button{
+    opacity: 0;
+    width: 25px;
+    height: 6px;
+}
+
+.slick-custom-dots li.slick-active{
+    background: #FFFFFF;
+}
+
+/*.slick-custom-dots li button:before{
+}
+.slick-custom-dots li button:before:hover{
+}
+.slick-custom-dots li.slick-active button{
+    color: rgba(255, 255, 255, 1); 
+}*/
+/* .slider-card{
+    display: flex !important;
+    flex-direction: row;
+    color: #fff;
+    justify-content: space-around;
+} */
+/* .slider-text-style > div > *{
+    margin-bottom: 26px;
+} */
+/* .container-cake-firs-section-style{
+    display: flex;
+    justify-content: flex-end;
+} */
+/* .cake-firs-section-style{
+    position: relative;
+    width: 200px;
+    height: 240px;
+    margin-right: 80px;
+    margin-top: -50px;
+}
+.cake-firs-section-style-3{
+    position: relative;
+    margin-right: 60px;
+    margin-top: 34px;
+    width: 240px;
+    height: 100px;
+}
+.most-popular-card{
+    background: gray;
+    width: 100%;
+    height: 611px;
+}
+.custom-arrow-style{
+    width: 50px;
+    height: 50px;
+    background: gray;
+} */

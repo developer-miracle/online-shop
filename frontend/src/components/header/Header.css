@@ -1,0 +1,59 @@
+.appbar-style {
+    /* background-color: #fff !important; */
+    height: 140px;
+    /* font-family: 'Mulish', sans-serif; */
+    /* color: #2B2A28 !important;  */
+    justify-content: center;
+    /* visibility: 'visible'; */
+    transition: ease-in-out .3s !important;
+}
+
+/* .active{
+    background: #FFECC8;
+    background: linear-gradient(90deg, #21A5B5 0%, #71B2B4 100%);
+    border-radius: 1px;
+} */
+
+.ml-10 {
+    margin-left: 10px;
+}
+
+.style-discount {
+    padding: 0;
+    margin: 0;
+    color: #F93C00 !important;
+}
+
+.box-style {
+    /* color: black; */
+    /* margin-top: 30px; */
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.phone-number {
+    color: #2B2A28;
+    text-decoration: none;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 140%;
+    /* or 25px */
+}
+
+.text-phone-number {
+    color: gray;
+}
+
+.link-style {
+    /* user-select: none; */
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    /* padding: 0 !important; */
+}
+
+.link-style-mobile {
+    padding: 0 !important;
+}
+
